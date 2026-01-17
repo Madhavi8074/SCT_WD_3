@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #1d2671, #c33764);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+/* Game Card */
+.game-container {
+    background: #ffffff;
+    color: #333;
+    padding: 30px;
+    border-radius: 25px;
+    text-align: center;
+    width: 340px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+h1 {
+    margin-bottom: 10px;
+    color: #c33764;
+}
+
+#status {
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+/* Board */
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+/* Cells */
+.cell {
+    width: 90px;
+    height: 90px;
+    background: #f3f4f6;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.cell:hover {
+    background: #e0e7ff;
+}
+
+/* X & O Colors */
+.cell.X {
+    color: #2563eb;
+}
+
+.cell.O {
+    color: #dc2626;
+}
+
+/* Winning Cells */
+.cell.win {
+    background: #22c55e;
+    color: white;
+}
+
+/* Button */
+button {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 25px;
+    background: linear-gradient(135deg, #1d2671, #c33764);
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
